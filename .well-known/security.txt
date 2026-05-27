@@ -1,0 +1,4 @@
+Contact: mailto:security@fortunapalaceplaza.example
+Expires: 2027-05-27T14:20:47.064Z
+Preferred-Languages: en, de, fr
+Canonical: https://tishdxkfbskxbkkdjkcbtidbdismxb-oss.github.io/.well-known/security.txt

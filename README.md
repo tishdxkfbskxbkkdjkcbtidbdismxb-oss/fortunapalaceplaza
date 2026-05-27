@@ -1,2 +1,0 @@
-# fortunapalaceplaza
-Fortuna Palace Plaza
